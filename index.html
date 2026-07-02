@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bluetooth - CI Tracker | GATT Logs & Automation</title>
+  <meta name="description" content="Bluetooth - CI Tracker is a BLE debugging tool for iPhone. Scan BLE devices, inspect GATT, send Hex commands, build reusable Profiles, configure parsers and timers, and inspect live logs." />
+  <meta name="keywords" content="BLE debugger, Bluetooth scanner, GATT logs, CoreBluetooth, Hex commands, BLE profiles, BLE automation, firmware testing, hardware debugging" />
+  <meta property="og:title" content="Bluetooth - CI Tracker" />
+  <meta property="og:description" content="A profile-based BLE debugging workspace for scanning, GATT inspection, Hex commands, parsers, timers, receive rules, and live logs." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/app-icon.png" />
+  <meta name="theme-color" content="#0b1220" />
+  <link rel="icon" href="assets/app-icon.png" />
+  <link rel="apple-touch-icon" href="assets/app-icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Bluetooth - CI Tracker home">
+      <img src="assets/app-icon.png" alt="Bluetooth - CI Tracker icon" class="brand-icon" />
+      <span>
+        <strong>Bluetooth - CI Tracker</strong>
+        <small>GATT Logs & Automation</small>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="#features">Features</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#screens">Screens</a>
+      <a href="#privacy">Privacy</a>
+      <a class="nav-cta" href="https://apps.apple.com/app/id6451366993">Download</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow">
+          <span class="dot"></span>
+          Version 2.0 · Fully Rebuilt for BLE Development
+        </div>
+        <h1>Debug BLE devices with reusable Profiles, live logs, and automation.</h1>
+        <p class="hero-text">
+          Bluetooth - CI Tracker helps developers, firmware engineers, hardware teams,
+          and testers scan nearby BLE peripherals, inspect GATT services, send Hex commands,
+          parse notifications, configure timers, and review live TX / RX logs in one place.
+        </p>
+        <div class="hero-actions">
+          <a class="app-store-button" href="https://apps.apple.com/app/id6451366993" aria-label="Download on the App Store">
+            <span class="apple-mark"></span>
+            <span>
+              <small>Download on the</small>
+              <strong>App Store</strong>
+            </span>
+          </a>
+          <a class="secondary-button" href="#features">Explore Features</a>
+        </div>
+        <div class="stats">
+          <div><strong>GATT</strong><span>service inspection</span></div>
+          <div><strong>Hex</strong><span>command templates</span></div>
+          <div><strong>Live</strong><span>BLE logs</span></div>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-label="Bluetooth - CI Tracker screenshot">
+        <div class="phone phone-main">
+          <img src="assets/preview-automation.png" alt="Bluetooth - CI Tracker automation screen" />
+        </div>
+        <div class="floating-card card-top">
+          <span class="card-icon">RX</span>
+          <div>
+            <strong>Receive Rules</strong>
+            <small>Parse and respond automatically</small>
+          </div>
+        </div>
+        <div class="floating-card card-bottom">
+          <span class="card-icon">TX</span>
+          <div>
+            <strong>Command Templates</strong>
+            <small>Reusable Hex payloads</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="trusted-strip">
+      <span>Built for</span>
+      <strong>BLE development</strong>
+      <strong>Firmware testing</strong>
+      <strong>Hardware integration</strong>
+      <strong>Protocol debugging</strong>
+      <strong>Device validation</strong>
+    </section>
+
+    <section id="features" class="section">
+      <div class="section-heading">
+        <span class="eyebrow simple">Core Features</span>
+        <h2>From scanning to repeatable BLE validation.</h2>
+        <p>Version 2.0 turns the app into a profile-based BLE protocol workspace instead of a one-time manual scanner.</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <div class="feature-icon">⌕</div>
+          <h3>BLE Scanner</h3>
+          <p>Scan nearby Bluetooth Low Energy peripherals and filter by device name, RSSI, and advertised Service UUID.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">G</div>
+          <h3>GATT Inspection</h3>
+          <p>Connect to peripherals, discover services and characteristics, read values, write data, and enable notifications.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">P</div>
+          <h3>Reusable Profiles</h3>
+          <p>Save commands, parsers, timers, services, characteristics, and receive rules for devices you work with often.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">0x</div>
+          <h3>Hex Commands</h3>
+          <p>Create command templates for repeated testing and faster firmware iteration.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">ƒ</div>
+          <h3>Data Parsers</h3>
+          <p>Transform raw bytes and Hex values into meaningful data using parser steps and protocol rules.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon">LOG</div>
+          <h3>Live Logs</h3>
+          <p>Inspect SYSTEM, TX, RX, PARSE, and ERROR events, search history, and share logs on a trusted local network.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="workflow" class="section workflow-section">
+      <div class="workflow-copy">
+        <span class="eyebrow simple">Automation Workflow</span>
+        <h2>Save the whole debugging setup, not just one command.</h2>
+        <p>
+          Build a Profile for each BLE device. Configure scan filters, GATT characteristics,
+          command payloads, notification rules, timers, parsers, and logs so your testing workflow
+          is repeatable across firmware versions.
+        </p>
+        <ul class="check-list">
+          <li>Scan and connect to BLE peripherals</li>
+          <li>Discover and inspect GATT services</li>
+          <li>Send reusable Hex command templates</li>
+          <li>Parse notifications and raw byte data</li>
+          <li>Track live logs and local log sharing</li>
+        </ul>
+      </div>
+      <div class="workflow-panel">
+        <div class="workflow-step active"><span>01</span><strong>Scan</strong><small>Find nearby peripherals</small></div>
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><span>02</span><strong>Inspect</strong><small>Explore GATT services</small></div>
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><span>03</span><strong>Automate</strong><small>Commands, parsers, timers</small></div>
+        <div class="workflow-line"></div>
+        <div class="workflow-step"><span>04</span><strong>Log</strong><small>Review TX / RX events</small></div>
+      </div>
+    </section>
+
+    <section id="screens" class="section screenshots-section">
+      <div class="section-heading">
+        <span class="eyebrow simple">App Screens</span>
+        <h2>A practical console for BLE projects.</h2>
+        <p>Designed around real debugging tasks: scan, profile, automate, inspect logs, and learn the workflow.</p>
+      </div>
+      <div class="screens-grid">
+        <figure>
+          <img src="assets/preview-scan.png" alt="BLE scanner preview" />
+          <figcaption>Scan nearby BLE devices</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/preview-profiles.png" alt="BLE profiles preview" />
+          <figcaption>Build reusable Profiles</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/preview-automation.png" alt="BLE automation preview" />
+          <figcaption>Automate BLE workflows</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/preview-logs.png" alt="BLE logs preview" />
+          <figcaption>Inspect live BLE logs</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/preview-guide.png" alt="BLE guide preview" />
+          <figcaption>Learn BLE debugging fast</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section compare-section">
+      <div class="section-heading">
+        <span class="eyebrow simple">Technical Scope</span>
+        <h2>Focused on standard BLE / GATT debugging.</h2>
+        <p>Bluetooth - CI Tracker is built for the common BLE workflows available to iPhone apps through public iOS APIs.</p>
+      </div>
+      <div class="scope-grid">
+        <div class="scope-card supported">
+          <h3>Supported</h3>
+          <ul>
+            <li>BLE scanning</li>
+            <li>GATT service and characteristic inspection</li>
+            <li>Read / write / notify workflows</li>
+            <li>Hex command templates</li>
+            <li>Profiles, parsers, timers, and receive rules</li>
+            <li>Live logs and local log sharing</li>
+          </ul>
+        </div>
+        <div class="scope-card note">
+          <h3>Not a PAwR debugger</h3>
+          <p>
+            PAwR is a Bluetooth 5.4 advanced advertising feature. iOS does not expose public
+            CoreBluetooth APIs for direct PAwR subevents or response slots, so this app focuses
+            on standard BLE / GATT debugging.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="section privacy-section">
+      <div class="privacy-card">
+        <div>
+          <span class="eyebrow simple">Privacy</span>
+          <h2>Built for local debugging.</h2>
+          <p>
+            The App Store listing indicates that the developer does not collect data from this app.
+            Local live log sharing is designed for trusted local networks during debugging.
+          </p>
+          <div class="privacy-links">
+            <a href="https://codexapp.github.io/Privacy/index.html">Privacy Policy</a>
+            <a href="https://codexapp.github.io/Privacy/index.html?doc=user">Terms of Use</a>
+          </div>
+        </div>
+        <div class="privacy-badge">
+          <strong>Data Not Collected</strong>
+          <span>According to App Store privacy information</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <img src="assets/app-icon.png" alt="Bluetooth - CI Tracker app icon" />
+      <h2>Ready to debug your next BLE device?</h2>
+      <p>Download Bluetooth - CI Tracker on the App Store and build repeatable BLE testing workflows on iPhone.</p>
+      <a class="app-store-button dark" href="https://apps.apple.com/app/id6451366993">
+        <span class="apple-mark"></span>
+        <span>
+          <small>Download on the</small>
+          <strong>App Store</strong>
+        </span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Bluetooth - CI Tracker</strong>
+      <p>GATT Logs & Automation for BLE development.</p>
+    </div>
+    <div class="footer-links">
+      <a href="https://apps.apple.com/app/id6451366993">App Store</a>
+      <a href="https://codexapp.github.io/Privacy/index.html">Privacy Policy</a>
+      <a href="https://codexapp.github.io/Privacy/index.html?doc=user">Terms</a>
+    </div>
+  </footer>
+</body>
+</html>
